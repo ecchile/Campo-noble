@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "fuente": "tiendacamponoble.cl/collections/all",
+  "fecha": "2026-12-12",
+  "comuna": "Santiago (RM)",
+  "nota": "Precios con IVA, cajas de 5 kg (hamburguesa 4 kg)."
+ },
+ "precios": [
+  {
+   "nombre_tienda": "Caja arrachadera 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "29950",
+   "precio_kg_clp": "5990",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-arrachadera-5-kg",
+   "codigos_inventario": "413721;300651"
+  },
+  {
+   "nombre_tienda": "Caja Baby Back Ribs al vacío 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "52450",
+   "precio_kg_clp": "10490",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-baby-back-ribs-al-vacio-5-kg",
+   "codigos_inventario": "335821;612721;302151"
+  },
+  {
+   "nombre_tienda": "Caja chuleta centro 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "27450",
+   "precio_kg_clp": "5490",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-chuleta-centro",
+   "codigos_inventario": "605421;612521;300851"
+  },
+  {
+   "nombre_tienda": "Caja Chuleta Vetada 5kg",
+   "peso_kg": "5",
+   "precio_clp": "27450",
+   "precio_kg_clp": "5490",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-chuleta-vetada",
+   "codigos_inventario": "605521;300951"
+  },
+  {
+   "nombre_tienda": "Caja Entraña de Cerdo al vacío 5kg",
+   "peso_kg": "5",
+   "precio_clp": "53955",
+   "precio_kg_clp": "10791",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/entrana-de-cerdo-caja-5-kg",
+   "codigos_inventario": "320621;335921"
+  },
+  {
+   "nombre_tienda": "Caja Filete a la mostaza al vacío 5kg",
+   "peso_kg": "5",
+   "precio_clp": "39950",
+   "precio_kg_clp": "7990",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-filete-a-la-mostaza-al-vacio-5-kg",
+   "codigos_inventario": "611521"
+  },
+  {
+   "nombre_tienda": "Caja Filete al vacío 5kg",
+   "peso_kg": "5",
+   "precio_clp": "42950",
+   "precio_kg_clp": "8590",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-filete-al-vacio",
+   "codigos_inventario": "602821;412521"
+  },
+  {
+   "nombre_tienda": "Caja Loin Kaburi \"plateada de lomo\" al vacío 5kg",
+   "peso_kg": "5",
+   "precio_clp": "42950",
+   "precio_kg_clp": "8590",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-loin-kaburi-plateada-de-lomo-5-kg",
+   "codigos_inventario": "602721;601421;409031"
+  },
+  {
+   "nombre_tienda": "Caja Lomo Centro entero 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "36450",
+   "precio_kg_clp": "7290",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-lomo-centro-entero",
+   "codigos_inventario": "606321;612621;301351;304522"
+  },
+  {
+   "nombre_tienda": "Caja Lomo vetado porcionado 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "31450",
+   "precio_kg_clp": "6290",
+   "disponible": "no (agotado)",
+   "url": "https://tiendacamponoble.cl/products/caja-lomo-vetado-porcionado-5-kg-copia-1",
+   "codigos_inventario": "411221;356421;301451"
+  },
+  {
+   "nombre_tienda": "Caja Medallones de Lomo Centro 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "34950",
+   "precio_kg_clp": "6990",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-medallones-de-lomo-centro-5-kg",
+   "codigos_inventario": "612921"
+  },
+  {
+   "nombre_tienda": "Caja Medallones de pulpa pierna 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "30950",
+   "precio_kg_clp": "6190",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-medallones-de-pulpa-pierna",
+   "codigos_inventario": "608321"
+  },
+  {
+   "nombre_tienda": "Caja Panceta Laminada (Tocino) 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "32950",
+   "precio_kg_clp": "6590",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-panceta-laminada-5-kg",
+   "codigos_inventario": "414021;402661"
+  },
+  {
+   "nombre_tienda": "Caja Poncho Parrillero 5 kg",
+   "peso_kg": "5",
+   "precio_clp": "24950",
+   "precio_kg_clp": "4990",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/poncho-parrillero",
+   "codigos_inventario": "414821"
+  },
+  {
+   "nombre_tienda": "Caja pulpa pierna 5kg",
+   "peso_kg": "5",
+   "precio_clp": "25450",
+   "precio_kg_clp": "5090",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-pulpa-pierna",
+   "codigos_inventario": "605621;310123;413421;309333"
+  },
+  {
+   "nombre_tienda": "Caja pulpa pierna de cerdo a la chilena",
+   "peso_kg": "5",
+   "precio_clp": "29950",
+   "precio_kg_clp": "5990",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/pulpa-pierna-de-cerdo-a-la-chilena-1",
+   "codigos_inventario": "609721"
+  },
+  {
+   "nombre_tienda": "Caja Punta Costillita 5 kg (oferta; normal $24.950)",
+   "peso_kg": "5",
+   "precio_clp": "22455",
+   "precio_kg_clp": "4491",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-punta-costillita-5-kg",
+   "codigos_inventario": "411821;341121"
+  },
+  {
+   "nombre_tienda": "Mix Parrillero 5.0 kg",
+   "peso_kg": "5",
+   "precio_clp": "41450",
+   "precio_kg_clp": "8290",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-parrillera-copia",
+   "codigos_inventario": "606121;612121"
+  },
+  {
+   "nombre_tienda": "Caja Hamburguesa 40 unidades (4 kg)",
+   "peso_kg": "4",
+   "precio_clp": "31600",
+   "precio_kg_clp": "7900",
+   "disponible": "si",
+   "url": "https://tiendacamponoble.cl/products/caja-hamburguesa-40-unidades",
+   "codigos_inventario": "611421"
+  }
+ ]
+}
